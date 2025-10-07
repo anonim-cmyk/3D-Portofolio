@@ -140,7 +140,7 @@ const expCards = [
     imgPath: "/images/exp1.png",
     logoPath: "/images/logo1.png",
     title: "Data Mining Competitions",
-    date: "November 2024",
+    date: "2024",
     responsibilities: [
       "Performed data cleaning, feature engineering, and visualization.",
       "Presenting findings to the judges and securing the top position.",
@@ -152,7 +152,7 @@ const expCards = [
     imgPath: "/images/exp2.png",
     logoPath: "/images/logo2.png",
     title: "Mocktail Landing Page Project",
-    date: "June 2020 - December 2023",
+    date: "2023",
     responsibilities: [
       "Built responsive layouts with TailwindCSS and React.",
       "Implemented animations using GSAP for engaging user experience.",
@@ -238,18 +238,22 @@ const socialImgs = [
   {
     name: "insta",
     imgPath: "/images/insta.png",
+    href: "https://www.instagram.com/ilhamsyah_____?igsh=cDI1ZGc2a21tNnhs",
   },
   {
     name: "fb",
     imgPath: "/images/fb.png",
+    href: "https://www.facebook.com",
   },
   {
     name: "x",
     imgPath: "/images/x.png",
+    href: "https://x.com/",
   },
   {
     name: "linkedin",
     imgPath: "/images/linkedin.png",
+    href: "https://www.linkedin.com/in/ilham-syahdan-rochusy-a904b4381/",
   },
 ];
 

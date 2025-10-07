@@ -11,7 +11,9 @@ const Footer = () => {
         <div className="socials">
           {socialImgs.map((social, index) => (
             <div key={index} className="icon">
-              <img src={social.imgPath} alt="Icon" />
+              <a href={social.href}>
+                <img src={social.imgPath} alt="Icon" />
+              </a>
             </div>
           ))}
         </div>
