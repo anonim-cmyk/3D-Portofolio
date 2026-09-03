@@ -83,10 +83,6 @@ const techStackImgs = [
     imgPath: "/images/logos/react.png",
   },
   {
-    name: "Python Developer",
-    imgPath: "/images/logos/python.svg",
-  },
-  {
     name: "Backend Developer",
     imgPath: "/images/logos/node.png",
   },
@@ -95,7 +91,7 @@ const techStackImgs = [
     imgPath: "/images/logos/three.png",
   },
   {
-    name: "Project Manager",
+    name: "Git",
     imgPath: "/images/logos/git.svg",
   },
 ];
@@ -105,12 +101,6 @@ const techStackIcons = [
     name: "React Developer",
     modelPath: "/models/react_logo-transformed.glb",
     scale: 1,
-    rotation: [0, 0, 0],
-  },
-  {
-    name: "Python Developer",
-    modelPath: "/models/python-transformed.glb",
-    scale: 0.8,
     rotation: [0, 0, 0],
   },
   {
@@ -126,7 +116,7 @@ const techStackIcons = [
     rotation: [0, 0, 0],
   },
   {
-    name: "Project Manager",
+    name: "Git",
     modelPath: "/models/git-svg-transformed.glb",
     scale: 0.05,
     rotation: [0, -Math.PI / 4, 0],
@@ -170,6 +160,20 @@ const expCards = [
       "Developed cross-platform mobile app using React Native.",
       "Integrated Firebase Authentication and Nile DB for event management.",
       "Tested the app on user devices locally, ensuring smooth event creation and participation.",
+    ],
+  },
+  {
+    review:
+      "Built Sentriposts monitoring platform using Next.js, Tailwind CSS, Clerk for authentication, Supabase for the database, and Inngest for background workflows.",
+    imgPath: "/images/sentriposts.png",
+    logoPath: "/images/sentriposts-logo.png",
+    title: "Sentriposts Monitoring Platform",
+    date: "2026",
+    responsibilities: [
+      "Developed modern user interface and application layout using Next.js and Tailwind CSS.",
+      "Integrated Clerk for secure user authentication and identity management.",
+      "Configured Supabase as the backend database solution for reliable data storage.",
+      "Implemented background job processing and event-driven workflows using Inngest.",
     ],
   },
 ];

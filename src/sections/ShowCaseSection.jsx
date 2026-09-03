@@ -89,9 +89,11 @@ const ShowCaseSection = () => {
 
             <div className="project" ref={project3Ref}>
               <div className="image-wrapper bg-[#ffefdb]">
-                <img src="/images/project3.png" alt="project-tiga" />
+                <a href="https://sentri-post.vercel.app">
+                  <img src="/images/project3.png" alt="project-tiga" />
+                </a>
               </div>
-              <h2>YC Directory - A Startup Showcase App</h2>
+              <h2>SENTRIPOSTS - Automation Posting With Background Job</h2>
             </div>
           </div>
         </div>
