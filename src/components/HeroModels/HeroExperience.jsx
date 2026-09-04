@@ -1,11 +1,12 @@
-import { OrbitControls } from "@react-three/drei";
-import { Canvas } from "@react-three/fiber";
+import { OrbitControls, View } from "@react-three/drei";
 import { useMediaQuery } from "react-responsive";
 import { Room } from "./Room";
 import HeroLights from "./HeroLights";
 import Particles from "./Particles";
+import { memo, Suspense } from "react";
+import { Canvas } from "@react-three/fiber";
 
-const HeroExperience = () => {
+const HeroExperience = memo(() => {
   const isTablet = useMediaQuery({ query: "(max-width: 1024px)" });
   const isMobile = useMediaQuery({ query: "(max-width: 768px)" });
   return (
@@ -20,15 +21,19 @@ const HeroExperience = () => {
       />
       <HeroLights />
       <Particles count={100} />
-      <group
-        scale={isMobile ? 0.7 : 1}
-        position={[0, -2.5, 0]}
-        rotation={[0, -Math.PI / 6, 0]}
-      >
-        <Room />
-      </group>
+      <Suspense fallback={null}>
+        <group
+          scale={isMobile ? 0.7 : 1}
+          position={[0, -2.5, 0]}
+          rotation={[0, -Math.PI / 6, 0]}
+        >
+          <Room />
+        </group>
+      </Suspense>
     </Canvas>
   );
-};
+});
+
+HeroExperience.displayName = "HeroExperience";
 
 export default HeroExperience;
